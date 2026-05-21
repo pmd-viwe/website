@@ -29,16 +29,17 @@
             height: auto;
             display: block;
         }
-        .call-btn {
+
+        /* Contact Buttons */
+        .contact-btn {
             position: fixed;
-            bottom: 20px;
             right: 20px;
             background: #25D366;
             color: white;
             border: none;
-            padding: 15px 20px;
+            padding: 14px 20px;
             border-radius: 50px;
-            font-size: 17px;
+            font-size: 16px;
             font-weight: bold;
             cursor: pointer;
             box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
@@ -48,28 +49,14 @@
             z-index: 1000;
             text-decoration: none;
         }
-        .call-btn:hover {
+        .contact-btn:hover {
             background: #20b858;
             transform: scale(1.05);
         }
-        .whatsapp-btn {
-            position: fixed;
-            bottom: 80px;
-            right: 20px;
-            background: #25D366;
-            color: white;
-            border: none;
-            padding: 12px 20px;
-            border-radius: 50px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            z-index: 1000;
-        }
+
+        .call-btn     { bottom: 20px; background: #d32f2f; }
+        .whatsapp-btn { bottom: 80px; }
+        .email-btn    { bottom: 140px; background: #4285F4; }
     </style>
 </head>
 <body>
@@ -79,13 +66,18 @@
     </div>
 
     <!-- Call Button -->
-    <a href="tel:9101080143" class="call-btn">
+    <a href="tel:9101080143" class="contact-btn call-btn">
         📞 Call Now
     </a>
 
     <!-- WhatsApp Button -->
-    <a href="https://wa.me/919101080143" target="_blank" class="whatsapp-btn">
+    <a href="https://wa.link/yt8rne" target="_blank" class="contact-btn whatsapp-btn">
         💬 WhatsApp
+    </a>
+
+    <!-- Email Button -->
+    <a href="mailto:hkenterprise1982@gmail.com" class="contact-btn email-btn">
+        ✉️ Email Us
     </a>
 
 </body>
